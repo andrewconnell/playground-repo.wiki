@@ -1,5 +1,3 @@
-# How to create a good pull request (PR)
-
 *Put quite simply: the easier it is to read & understand your PR, the easier it is to get it approved & merged!*
 
 Each of the following sections address different topics that you can follow or avoid when creating a new issue.
@@ -15,11 +13,11 @@ Each of the following sections address different topics that you can follow or a
 
 ## Create a good title
 
-> Follow the same guidance provided in [How to create a good issue: Create a good title](Repo-IssueList-HOWTO-CreateGoodIssues#create-a-good-title).
+> Follow the same guidance provided in [How to create a good issue: Create a good title](How-to-Create-Good-Issues#create-a-good-title).
 
 ## Fill out all sections (and remove guidance)
 
-> Follow the same guidance provided in [How to create a good issue: Fill out all sections (and remove guidance)](Repo-IssueList-HOWTO-CreateGoodIssues#fill-out-all-sections-and-remove-guidance).
+> Follow the same guidance provided in [How to create a good issue: Fill out all sections (and remove guidance)](How-to-Create-Good-Issues#fill-out-all-sections-and-remove-guidance).
 
 When submitting a PR, it's important to be clear on three main points:
 

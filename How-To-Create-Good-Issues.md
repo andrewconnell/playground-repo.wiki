@@ -1,11 +1,9 @@
-# How to create a good issue
-
 *Put quite simply: the easier it is to read & understand your issue, the easier it is to help or address the issue. This page will guide you to create a good issue that the community will want to engage with you on!*
 
 - [Create a good title](#create-a-good-title)
 - [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance)
 - [Use markdown formatting](#use-markdown-formatting)
-- [Use code formatting (inline & blocks)](#use-code-formatting-inline-blocks)
+- [Use code formatting (inline & blocks)](#use-code-formatting-inline--blocks)
 - [Referencing additional materials](#referencing-additional-materials)
 
 ## Create a good title

@@ -1,5 +1,3 @@
-# Issue list labels
-
 We use labels to classify and categorize issues in this list & strive to classify every issue. Each label has a brief description explaining what it means. You can find those here: **[/SharePoint/sp-dev-docs/labels](/SharePoint/sp-dev-docs/labels)**.
 
 On this page we provide a bit more information on specific labels.
@@ -18,13 +16,13 @@ If there's no response from the OP after a period of time, the **no-recent-activ
 
 This label indicates we need additional context or details about the OP's scenario. Browser versions, installed software versions, target environment... the more information you provide the easier it is to help!
 
-For more guidance, see the page [How to create a good issue](Repo-IssueList-HOWTO-CreateGoodIssues).
+For more guidance, see the page [How to create a good issue](How-to-Create-Good-Issues).
 
 ## Needs: Reproduce Steps
 
 Similar to the **Needs: Context Detail** label, this label is used when we can't reproduce an error or problem the OP submitted. In those cases, we're asking for detailed steps to help us replicate the problem. If we can't replicate it, its very hard to help.
 
-For more guidance, see the page [How to create a good issue](Repo-IssueList-HOWTO-CreateGoodIssues).
+For more guidance, see the page [How to create a good issue](How-to-Create-Good-Issues).
 
 ## Needs: Triage
 
@@ -38,7 +36,7 @@ This label indicates Microsoft is tracking the issue in their internal systems. 
 
 This label indicates your issue needs more detail. New issues contain a template with sections you should fill out. Each of these sections also contain some blockquoted sections with guidelines. If you didn't complete the these sections, we'll classify your issue with this tag & include the **Needs: Author Feedback** label.
 
-Before we can look at your issue, you need to finish submitting it. For more guidance, see the page [How to create a good issue](Repo-IssueList-HOWTO-CreateGoodIssues).
+Before we can look at your issue, you need to finish submitting it. For more guidance, see the page [How to create a good issue](How-to-Create-Good-Issues).
 
 ## type:invalid-not-dev-issue
 
