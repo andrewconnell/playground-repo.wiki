@@ -7,6 +7,7 @@ On this page, learn how we use the issue list in this repo, including:
 - [Our approach to closed issues](#our-approach-to-closed-issues)
 - [Our approach to locked issues](#our-approach-to-locked-issues)
 - [List automation - the SP Dev Docs bot](#list-automation---the-sp-dev-docs-bot)
+- [Special actions](#special-actions)
 
 ## How we use the issue list
 
@@ -75,3 +76,21 @@ There is a special process hooked up to the issue list that automates some tasks
 - close issues when they're tagged with certain labels
 - tag issues with certain labels when issues become stale
 - lock issues that have been closed for a period of time
+
+## Special actions
+
+This section details specific actions taken on the issue list.
+
+### January 2020 - Closed all old & un-tracked issues
+
+In January 2020, we initiated a cleanup project on our issue list. The motivation was to remove old issues that had no activity for over six months and were not being tracked by the Microsoft SharePoint engineering team.
+
+At times, issues are submitted with no follow-up from the original poster making it impossible to move forward on them. These can include bug/error reports that have since been addressed/resolved by updates to the SharePoint platform or to new library/tool releases. Outdated issues and those that are no longer relevant confuse developers when these are left as open.
+
+Furthermore, we implemented a new practice to lock issues that have been closed with no activity for more than 7 days. As [addressed on this page](#our-approach-to-closed-issues), closed issues are seen as resolved questions/bugs/discussions. Closed issues aren't monitored and therefore, people who add a comment to a closed issue can get frustrated that no one is paying attention to it. We are now following a common practice in the industry to lock these threads blocking future comments.
+
+The specific changes implemented were as follows:
+
+- Closed & locked all issues with no labels assigned to them (*impacted ~80 issues*)
+- Close & locked all un-tracked issues with no activity prior to July 2019 (*impacted ~250 issues*)
+- Locked all issues that had been closed for more than 7 days (*this includes all previously closed issues and those closed as part of the above actions*)
